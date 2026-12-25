@@ -25,6 +25,8 @@ Use skills when relevant. Invoke manually with `ctrl+k` or `/skill-name`.
 4. **TDD**: implement each slice test-first
 5. **Code-review**: review the diff against spec and risk
 
+**Implementations always run in a subagent**, unless the user says otherwise: the main session designs, delegates and reviews; the subagent writes the code. Give it the full context (issue, decisions, branch/worktree, project rules), since it starts fresh.
+
 ## Workflow: Bugs
 
 1. **Diagnosing-bugs**: build feedback loop, reproduce, hypothesize, fix

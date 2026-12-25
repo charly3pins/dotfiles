@@ -12,7 +12,7 @@ Single-agent setup with plan/build modes and skills for a full feature developme
 
 | Skill | Purpose |
 |-------|---------|
-| `tdd` | Test-driven development with red-green loop, seams-first |
+| `tdd` | Test-driven development with red-green loop |
 | `grill-me` | Relentless interview to stress-test a plan or design |
 | `to-prd` | Synthesize conversation into a structured PRD |
 | `to-issues` | Break PRD into vertical-slice tracer-bullet issues |
